@@ -1,15 +1,71 @@
 <div align="center">
 
-<h1>🔍 LTD SEO-Lib</h1>
+<img src="docs/marca/logo.svg" alt="Logo: LTD SEO Lib" width="120" />
 
-**Professional SEO, Security and Performance Analyzer for Node.js**
+# LTD SEO Lib: auditoria de sites em Node.js
 
-[![npm](https://img.shields.io/npm/v/ltd-seo-lib)](https://www.npmjs.com/package/ltd-seo-lib)
-[![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-green)](https://nodejs.org/)
-[![TypeScript](https://img.shields.io/badge/typescript-5-blue)](https://typescriptlang.org/)
-[![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
+**Confere SEO, segurança e desempenho de um site pelo terminal ou dentro do seu código.**
+
+Biblioteca e linha de comando em TypeScript, criada no LTD (Laboratório de Transformação Digital, Estácio Florianópolis). Lê meta tags, títulos, links, imagens, cabeçalhos de segurança e tempo de resposta. O manual abaixo está em inglês, como no npm.
+
+🔗 **npm:** [www.npmjs.com/package/ltd-seo-lib](https://www.npmjs.com/package/ltd-seo-lib) · **LTD:** [ltdestacio.com.br](https://ltdestacio.com.br)
+
+> 🤝 **Vai continuar o projeto (você ou outro agente/dev)?** A pasta `dist/` é gerada por `npm run build`: edite só `src/`. Varra apenas sites seus ou autorizados e use os limites de páginas e profundidade.
+
+<br/>
+
+![Node.js 18+](https://img.shields.io/badge/Node.js_18%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![npm_ltd-seo-lib](https://img.shields.io/badge/npm_ltd--seo--lib-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a_MIT-1E2B25?style=for-the-badge&logoColor=white)
 
 </div>
+
+---
+
+## 📑 Sumário
+
+1. [O que é](#-o-que-é)
+2. [É um SaaS ou Micro-SaaS?](#-é-um-saas-ou-micro-saas)
+3. [Visão geral em números](#-visão-geral-em-números)
+4. [Quick Start](#-quick-start)
+5. [Features](#-features)
+6. [CLI Usage](#-cli-usage)
+7. [Library Usage](#-library-usage)
+8. [Scores](#-scores)
+9. [Express Middleware](#-express-middleware)
+10. [API Reference](#-api-reference)
+11. [Troubleshooting](#-troubleshooting)
+12. [Example Project](#-example-project)
+13. [Contributing](#-contributing)
+14. [Estrutura de pastas](#-estrutura-de-pastas)
+15. [Perguntas frequentes](#-perguntas-frequentes)
+16. [Licença](#-licença)
+
+---
+
+## 🎯 O que é
+
+Biblioteca e CLI para Node.js que audita SEO, segurança e desempenho de qualquer site: meta tags, títulos, links, imagens, cabeçalhos HTTP e tempo de resposta. Relatório no terminal, API e middleware Express.
+
+---
+
+## 🏷 É um SaaS ou Micro-SaaS?
+
+Biblioteca de código aberto. Não é um serviço.
+
+---
+
+## 📊 Visão geral em números
+
+| Item | Quantidade |
+|---|---|
+| Arquivos no repositório | 56 |
+| Linhas de código | 3.963 |
+| Linguagens principais | TypeScript, JavaScript |
+
+Contagem de 25/12/2026, sem dependências nem arquivos gerados pela instalação.
 
 ---
 
@@ -269,7 +325,7 @@ interface AuditReport {
 
 ---
 
-## ⚠️ Troubleshooting
+## ⚠ Troubleshooting
 
 ### "Cannot find package 'ltd-seo-lib'"
 
@@ -325,18 +381,37 @@ npm start
 
 ---
 
-## 📄 License
+## 📁 Estrutura de pastas
 
-MIT License - [LTD - Laboratório de Transformação Digital](https://ltdestacio.com.br)
+```text
+src/analyzers/   as conferências de SEO, segurança e desempenho
+src/core/        navegação pelas páginas e notas
+src/cli/ e bin/  linha de comando
+src/express/     middleware
+src/reporters/   formatos de relatório
+dist/            resultado compilado
+```
+
+---
+
+## ❓ Perguntas frequentes
+
+**Substitui o Lighthouse?**
+Não. Ela não abre um navegador: confere o que o servidor devolve.
+
+**Uma nota alta garante posição no Google?**
+Não. A nota mostra só os itens técnicos conferidos.
+
+---
+
+## 📄 Licença
+
+MIT, conforme o `package.json`.
 
 ---
 
 <div align="center">
 
-**Developed with ❤️ by LTD - Laboratório de Transformação Digital**
-
-Estácio · Florianópolis, SC
-
-[npm](https://www.npmjs.com/package/ltd-seo-lib) · [GitHub](https://github.com/estevam5s/ltd-seo-lib)
+Feito por [Estevam Souza](https://www.estevamsouza.com.br)
 
 </div>
